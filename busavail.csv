@@ -1,0 +1,11 @@
+BusID,From,To,Date,Time,Seats,Boarding,Drop,Amount
+401,Chennai,Coimbatore,2025-08-25,06:00,40,Chennai Koyambedu,Coimbatore Gandhipuram,899
+402,Chennai,Madurai,2025-08-25,07:30,35,Chennai Koyambedu,Madurai Mattuthavani,999
+403,Coimbatore,Chennai,2025-08-25,09:00,45,Coimbatore Gandhipuram,Chennai Koyambedu,899
+404,Coimbatore,Trichy,2025-08-25,08:15,30,Coimbatore Gandhipuram,Trichy Central Bus Stand,734
+405,Coimbatore,Salem,2025-08-25,10:00,53,Coimbatore Gandhipuram,Salem New Bus Stand,545
+406,Madurai,Chennai,2025-08-25,11:00,50,Madurai Mattuthavani,Chennai Koyambedu,899
+407,Madurai,Tirunelveli,2025-08-25,13:00,48,Madurai Mattuthavani,Tirunelveli New Bus Stand,499
+408,Salem,Trichy,2025-08-25,14:30,52,Salem New Bus Stand,Trichy Central Bus Stand,345
+409,Tirunelveli,Chennai,2025-08-25,15:45,40,Tirunelveli New Bus Stand,Chennai Koyambedu,899
+410,Trichy,Madurai,2025-08-25,16:30,33,Trichy Central Bus Stand,Madurai Mattuthavani,399

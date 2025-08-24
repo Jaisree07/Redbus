@@ -1,0 +1,11 @@
+BusID,Checkpoint1,Checkpoint2,Checkpoint3,Checkpoint4
+401,Chengalpattu,Villupuram,Salem,Tiruppur
+402,Chengalpattu,Villupuram,Trichy,Dindigul
+403,Tiruppur,Salem,Villupuram,Chengalpattu
+404,Tiruppur,Karur,Musiri,Srirangam
+405,Tiruppur,Erode,Namakkal,Rasipuram
+406,Dindigul,Trichy,Villupuram,Chengalpattu
+407,Virudhunagar,Kovilpatti,Kayathar,Palayamkottai
+408,Namakkal,Musiri,Thuraiyur,Manachanallur
+409,Palayamkottai,Kovilpatti,Virudhunagar,Madurai
+410,Thuvarankurichi,Natham,Melur,Thiruparankundram
